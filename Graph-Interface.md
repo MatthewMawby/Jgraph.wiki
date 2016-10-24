@@ -1,4 +1,3 @@
-#Graph Interface
 
 >**addNode()**  
 > @param: N name | the node label1  
