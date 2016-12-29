@@ -9,4 +9,5 @@
 |`HashMap<E,Integer>` |**public HashMap<E,Integer> getEdges()**<br>Returns a HashMap where the keys are all of the edges in the graph and the values are the number of times that edge occurs in the graph.|
 |`HashSet<N>`         |**public HashSet<N> getNeighborsTo(N node_label)**<br>Returns a HashSet of all the nodes that can be reached from the given node.|
 |`HashSet<N>`         |**public HashSet<N> getNeighborsFrom(N node_label)**<br>Returns a HashSet of all the nodes that you can reach the given node from.|
-|`ArrayList<N>`       |**public ArrayList<N> shortestPath(N source, N destination)**<br>Returns an ArrayList of nodes representing the path from specified source node to the specified destination node.|
+|`ArrayList<N>`       |**public ArrayList<N> shortestPath(N source, N destination)**<br>Returns an ArrayList of nodes representing the path from specified source node to the specified destination node. Non-Numeric edge labels are treated as having equal weight.|
+|`HashMap<N,Double>`       |**public HashMap<N,Double> shortestPathTree(N source)**<br>Returns a HashMap where the keys are node labels and the values are the distances to that node from the source node.|
